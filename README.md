@@ -1,24 +1,42 @@
-# Poonam Nasit — portfolio
+# Poonam Nasit – portfolio website
 
-Personal portfolio website of Poonam Nasit, embedded developer and test engineer for automotive systems.
+A ready-to-upload website for GitHub Pages: English at `/`, German at `/de/`, light and dark mode, a 3D hero animation, and interactive project diagrams. No cookies and no tracking. Fonts and scripts are stored in this folder, so nothing loads from Google.
 
-Live at **https://poonamnasit.github.io**
+## Upload it (about 5 minutes)
 
-## How it works
+1. Unzip this file.
+2. Open your repository **poonamnasit.github.io** on GitHub.
+3. Optional: keep a copy of the old site first (download the repository as a ZIP, via "Code" → "Download ZIP").
+4. Delete the old `index.html` (and the old `thumbnail.png` if you no longer need it).
+5. Click **Add file → Upload files** and drag in **everything inside** the unzipped folder: `index.html`, `privacy.html`, `de`, `assets`, `cv`, `robots.txt`, `sitemap.xml`, `.nojekyll`.
+   Tip: on a Mac, press Cmd+Shift+. in Finder to see the hidden `.nojekyll` file.
+6. Click **Commit changes**. The new site is live at https://poonamnasit.github.io/ within 1–2 minutes.
 
-- The whole site is one file: `index.html` (HTML, CSS and JavaScript, with the profile photo embedded).
-- It is hosted for free with GitHub Pages from the `main` branch.
-- `.nojekyll` tells GitHub Pages to serve the files as they are.
+## Add your CV (recommended)
 
-## Editing
+Put your CV as PDF into the `cv` folder with exactly these names:
 
-Change `index.html` and commit to `main`. GitHub Pages republishes the site automatically, usually within a few minutes.
+- `cv/Poonam_Nasit_CV_EN.pdf` – English CV
+- `cv/Poonam_Nasit_Lebenslauf_DE.pdf` – German Lebenslauf (optional; the German page falls back to the English CV)
 
-## Custom domain (later)
+The "Download CV" buttons appear automatically once the file is there. Until then they stay hidden.
 
-When `poonam-nasit.com` is bought:
+## Things to check and personalise
 
-1. Add a file named `CNAME` containing `poonam-nasit.com`.
-2. At the domain registrar, add A records for `@` pointing to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153, and a CNAME record for `www` pointing to `poonamnasit.github.io`.
-3. In the repository's Settings → Pages, enter the domain and tick "Enforce HTTPS".
-4. In `index.html`, change the `canonical` and `og:url` links to `https://poonam-nasit.com/`.
+- **German text** (`de/index.html`, `de/datenschutz.html`): ask a native speaker to read it once.
+- **GitHub project descriptions** in "More on GitHub": two of them (LiDAR, image classification) are short guesses from the repository names. Correct them if needed.
+- **Thesis topic**: if AUMOVIO allows it, name it in the "Master's thesis" entry.
+- **Numbers**: real figures make experience stronger, e.g. how many test cases you automated or releases you validated.
+- **Availability**: add a start date to the green "Open to roles…" line once you know when the thesis ends.
+
+## Where to edit what
+
+- Texts: `index.html` (English) and `de/index.html` (German). Edit both when you change content.
+- Colours and fonts: `assets/css/site.css` (colour values at the top, for light and dark).
+- 3D scene: `assets/js/hero3d.js`. Phones and devices without WebGL show a lighter 2D animation instead.
+- Privacy page: `privacy.html` and `de/datenschutz.html`.
+
+## Next steps (optional)
+
+- Register the site in Google Search Console and submit `sitemap.xml`.
+- A custom domain (e.g. poonamnasit.de) can be connected in the repository's Settings → Pages.
