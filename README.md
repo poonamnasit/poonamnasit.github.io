@@ -72,7 +72,7 @@ This website grows with my career and is updated regularly while I finish my Mas
 
 **In progress**
 
-- [ ] Downloadable CV (English and German)
+- [ ] Downloadable CV in German (English is online)
 - [ ] Master's thesis topic, once it can be shared
 - [ ] Measurable results in the experience section (test cases automated, releases validated)
 - [ ] Availability date for my next role
