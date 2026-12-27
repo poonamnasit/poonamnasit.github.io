@@ -92,6 +92,7 @@ This website grows with my career and is updated regularly while I finish my Mas
 
 | Date | Update |
 |---|---|
+| 26 Dec 2026 | **Version 3:** scroll-driven 3D opening, moving skill rows, closing name, AI and LLM skills |
 | 14 Dec 2026 | **Version 2:** new design, English and German pages, 3D hero, interactive project diagrams, dark mode, privacy pages |
 | 3 Dec 2026 | Link preview image for sharing on LinkedIn |
 | 3 Dec 2026 | **Version 1:** first one-page portfolio launched on GitHub Pages |
