@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Poonam Nasit – Embedded-Testingenieurin, Automotive und autonome Systeme</title>
-<meta name="claude:search" content="Personal portfolio website of an embedded software and test engineer for automotive systems. A 3D animated hero shows a car planning an evasive overtaking manoeuvre; below are project case studies with animated diagrams, an interactive path-planning slider, experience, a timeline, skills and contact. Light and dark themes, English and German versions.">
+<meta name="claude:search" content="Personal portfolio website of an embedded software and test engineer for automotive systems. The opening turns a 3D car through 360 degrees as you scroll and makes it see-through to show brakes, CAN bus and digital key; a second scene shows an evasive overtaking manoeuvre; below are project case studies with animated diagrams, an interactive path-planning slider, experience, a timeline, skills and contact. Light and dark themes, English and German versions.">
 <meta name="description" content="Poonam Nasit, Embedded-Software- und Testingenieurin für Automotive-Systeme. Über 3 Jahre Validierung von Bremssteuergeräte-Software bei Continental; Masterarbeit bei AUMOVIO; M.Eng. AI Engineering of Autonomous Systems an der TH Ingolstadt.">
 <link rel="canonical" href="https://poonamnasit.github.io/de/">
 <link rel="alternate" hreflang="en" href="https://poonamnasit.github.io/">
@@ -62,7 +62,11 @@
   "CANoe",
   "Test automation",
   "Autonomous driving",
-  "Path planning"
+  "Path planning",
+  "Large language models",
+  "LLM agents",
+  "Retrieval-augmented generation",
+  "Model Context Protocol"
  ],
  "knowsLanguage": [
   "en",
@@ -79,7 +83,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top">Poonam Nasit<span>.</span></a>
+    <a class="brand" href="#start">Poonam Nasit<span>.</span></a>
     <nav class="nav" aria-label="Abschnitte">
 <a href="#projects">Projekte</a><a href="#experience">Erfahrung</a><a href="#about">Über mich</a><a href="#skills">Kenntnisse</a><a href="#contact">Kontakt</a>    </nav>
     <div class="tools">
@@ -91,6 +95,27 @@
 </header>
 
 <main id="main">
+<section class="turn" id="start" aria-label="Einführung">
+  <div class="turn-pin">
+    <div class="turn-canvas" aria-hidden="true"></div>
+    <p class="turn-hi">Hallo, ich bin Poonam Nasit</p>
+    <div class="turn-step on"><strong>Embedded
+Software
+und Test</strong><p>Drei Jahre Validierung sicherheitskritischer Bremssteuergeräte-Software bei Continental.</p></div>
+    <div class="turn-step"><strong>Brems-ECUs
+im Test</strong><p>MK100 und MKC2 EBS: automatisierte Tests mit CANoe, Python und C/C++ sowie Fehleranalyse bis zur Ursache auf dem CAN-Bus.</p></div>
+    <div class="turn-step"><strong>Digitaler
+Auto-
+schlüssel</strong><p>BLE/UWB-Abstandstests am CoSmA-Prüfstand bei AUMOVIO.</p></div>
+    <div class="turn-step"><strong>Autonome
+Systeme</strong><p>Ein Planer für Ausweichmanöver, getestet in CARLA, im Rahmen meines Masterstudiums an der TH Ingolstadt.</p></div>
+    <div class="turn-foot">
+      <div class="turn-hint">Scrollen, um das Auto zu drehen<span class="turn-bar"><i></i></span></div>
+      <div class="cta"><a class="btn fill" href="#projects">Meine Projekte</a><a class="btn" href="#top">Über mich</a></div>
+    </div>
+  </div>
+</section>
+
 <section class="hero" id="top">
   <div class="wrap">
     <div class="hero-grid">
@@ -125,6 +150,8 @@
 <div><svg class="ficon spin-disc" viewBox="0 0 40 40" aria-hidden="true"><g class="disc"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--ink)" stroke-width="2.5"/><circle cx="20" cy="20" r="5" fill="var(--ink)"/><circle cx="30.0" cy="20.0" r="1.6" fill="var(--ink)"/><circle cx="25.0" cy="28.7" r="1.6" fill="var(--ink)"/><circle cx="15.0" cy="28.7" r="1.6" fill="var(--ink)"/><circle cx="10.0" cy="20.0" r="1.6" fill="var(--ink)"/><circle cx="15.0" cy="11.3" r="1.6" fill="var(--ink)"/><circle cx="25.0" cy="11.3" r="1.6" fill="var(--ink)"/></g><path d="M31 9a15 15 0 0 1 4 9" stroke="var(--red)" stroke-width="5" stroke-linecap="round" fill="none"/></svg><strong>Bremssteuergeräte-Software</strong><span>Integrationstests für MK100 und MKC2 EBS, Continental 2021–2024</span></div><div><svg class="ficon" viewBox="0 0 40 40" aria-hidden="true"><clipPath id="fc"><rect x="2" y="4" width="36" height="32" rx="4"/></clipPath><g clip-path="url(#fc)"><path class="wave" d="M-16 14h6v12h6V14h10v12h4V14h8v12h6V14h6v12h4V14h10v12h4V14h8v12h6" fill="none" stroke="var(--blue)" stroke-width="2.4"/></g></svg><strong>CAN-Diagnose</strong><span>Fehleranalyse und Testautomatisierung mit CANoe, Python und C/C++</span></div><div><svg class="ficon" viewBox="0 0 40 40" aria-hidden="true"><circle class="pulse p1" cx="20" cy="20" r="6" fill="none" stroke="var(--blue)" stroke-width="2"/><circle class="pulse p2" cx="20" cy="20" r="6" fill="none" stroke="var(--blue)" stroke-width="2"/><rect x="15" y="13" width="10" height="15" rx="2.5" fill="var(--blue)"/></svg><strong>Digitaler Schlüssel</strong><span>BLE/UWB-Abstandstests am CoSmA-Prüfstand, AUMOVIO 2026</span></div><div><svg class="ficon" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 32H36M4 20H36" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="4 3"/><path class="trace" d="M4 32C14 32 14 12 24 12H36" fill="none" stroke="var(--blue)" stroke-width="2.6" stroke-linecap="round"/><rect x="28" y="28" width="8" height="6" rx="1.5" fill="var(--red)"/></svg><strong>Bahnplanung</strong><span>Planer für Ausweichmanöver, getestet in CARLA, TH Ingolstadt</span></div>    </div>
   </div>
 </section>
+
+<div class="marquee" aria-hidden="true"><div><span>CANoe</span><span>CAN / CAN-FD</span><span>Python</span><span>C / C++</span><span>Embedded C</span><span>Jenkins</span><span>Jira</span><span>MATLAB</span><span>UART</span><span>SPI</span><span>I2C</span></div><div><span>LLM-Agenten</span><span>RAG</span><span>Fine-Tuning</span><span>MCP</span><span>Token-Optimierung</span><span>CARLA</span><span>IPG CarMaker</span><span>Sensor fusion</span><span>BLE / UWB</span><span>Trajectory planning</span><span>Deep learning</span><span>Sphinx</span><span>Altium</span><span>Arduino</span><span>ModelSim</span><span>SAFe / Scrum</span></div></div>
 
 <section class="section" id="projects">
   <div class="wrap">
@@ -377,11 +404,12 @@
     <div class="skills-head">
       <h2>Kenntnisse und Werkzeuge</h2>
       <div class="sphere rise" id="skill-sphere" aria-hidden="true">
-<span class="g0">Embedded C</span><span class="g0">C</span><span class="g0">C++</span><span class="g0">Python</span><span class="g1">Software-Integrationstest</span><span class="g1">White-Box-Test</span><span class="g1">Testfallentwicklung</span><span class="g1">Fehlerursachenanalyse</span><span class="g1">CAN-Analyse</span><span class="g2">CAN</span><span class="g2">CAN-FD</span><span class="g2">UART</span><span class="g2">SPI</span><span class="g2">I2C</span><span class="g2">BLE/UWB</span><span class="g2">8051</span><span class="g2">ARM7</span><span class="g2">Arduino Uno, Mega, Nano</span><span class="g3">CANoe</span><span class="g3">MATLAB</span><span class="g3">IPG CarMaker</span><span class="g3">CARLA</span><span class="g3">Jenkins</span><span class="g3">Jira</span><span class="g3">GitHub</span><span class="g3">VS Code</span><span class="g3">Altium</span><span class="g3">ModelSim</span><span class="g3">Sphinx</span><span class="g4">Sensorfusion und Perzeption</span><span class="g4">Deep Learning</span><span class="g4">Fahrzeugregelung</span><span class="g4">Trajektorienplanung</span><span class="g4">LLMs</span>        <small>Ziehen zum Drehen</small>
+<span class="g0">Embedded C</span><span class="g0">C</span><span class="g0">C++</span><span class="g0">Python</span><span class="g1">Software-Integrationstest</span><span class="g1">White-Box-Test</span><span class="g1">Testfallentwicklung</span><span class="g1">Fehlerursachenanalyse</span><span class="g1">CAN-Analyse</span><span class="g2">CAN</span><span class="g2">CAN-FD</span><span class="g2">UART</span><span class="g2">SPI</span><span class="g2">I2C</span><span class="g2">BLE/UWB</span><span class="g2">8051</span><span class="g2">ARM7</span><span class="g2">Arduino Uno, Mega, Nano</span><span class="g3">CANoe</span><span class="g3">MATLAB</span><span class="g3">IPG CarMaker</span><span class="g3">CARLA</span><span class="g3">Jenkins</span><span class="g3">Jira</span><span class="g3">GitHub</span><span class="g3">VS Code</span><span class="g3">Altium</span><span class="g3">ModelSim</span><span class="g3">Sphinx</span><span class="g4">Sensorfusion und Perzeption</span><span class="g4">Deep Learning</span><span class="g4">Fahrzeugregelung</span><span class="g4">Trajektorienplanung</span><span class="g4">LLMs</span><span class="g4">LLM-Agenten</span><span class="g4">RAG</span><span class="g4">Fine-Tuning</span><span class="g4">MCP</span><span class="g4">Token-Optimierung</span>        <small>Ziehen zum Drehen</small>
       </div>
     </div>
-    <div class="skills" style="margin-top:28px">
-<div><h3>Programmierung</h3><ul><li>Embedded C</li><li>C</li><li>C++</li><li>Python</li></ul></div><div><h3>Test</h3><ul><li>Software-Integrationstest</li><li>White-Box-Test</li><li>Testfallentwicklung</li><li>Fehlerursachenanalyse</li><li>CAN-Analyse</li></ul></div><div><h3>Protokolle und Hardware</h3><ul><li>CAN</li><li>CAN-FD</li><li>UART</li><li>SPI</li><li>I2C</li><li>BLE/UWB</li><li>8051</li><li>ARM7</li><li>Arduino Uno, Mega, Nano</li></ul></div><div><h3>Werkzeuge</h3><ul><li>CANoe</li><li>MATLAB</li><li>IPG CarMaker</li><li>CARLA</li><li>Jenkins</li><li>Jira</li><li>GitHub</li><li>VS Code</li><li>Altium</li><li>ModelSim</li><li>Sphinx</li></ul></div><div><h3>Autonome Systeme</h3><ul><li>Sensorfusion und Perzeption</li><li>Deep Learning</li><li>Fahrzeugregelung</li><li>Trajektorienplanung</li><li>LLMs</li></ul></div>      <div>
+    <div class="skills-ai"><h3>KI und LLMs</h3><ul><li>LLMs</li><li>LLM-Agenten</li><li>RAG (Retrieval-Augmented Generation)</li><li>Fine-Tuning</li><li>MCP (Model Context Protocol)</li><li>Token-Optimierung</li></ul></div>
+    <div class="skills">
+<div><h3>Programmierung</h3><ul><li>Embedded C</li><li>C</li><li>C++</li><li>Python</li></ul></div><div><h3>Test</h3><ul><li>Software-Integrationstest</li><li>White-Box-Test</li><li>Testfallentwicklung</li><li>Fehlerursachenanalyse</li><li>CAN-Analyse</li></ul></div><div><h3>Protokolle und Hardware</h3><ul><li>CAN</li><li>CAN-FD</li><li>UART</li><li>SPI</li><li>I2C</li><li>BLE/UWB</li><li>8051</li><li>ARM7</li><li>Arduino Uno, Mega, Nano</li></ul></div><div><h3>Werkzeuge</h3><ul><li>CANoe</li><li>MATLAB</li><li>IPG CarMaker</li><li>CARLA</li><li>Jenkins</li><li>Jira</li><li>GitHub</li><li>VS Code</li><li>Altium</li><li>ModelSim</li><li>Sphinx</li></ul></div><div><h3>Autonome Systeme</h3><ul><li>Sensorfusion und Perzeption</li><li>Deep Learning</li><li>Fahrzeugregelung</li><li>Trajektorienplanung</li></ul></div>      <div>
         <h3>Sprachen</h3>
         <div class="meter"><span>Englisch</span><span class="cells" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>C1</b></div>
         <div class="meter"><span>Deutsch</span><span class="cells" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span><b>A2</b></div>
@@ -426,6 +454,7 @@
     </dl>
   </div>
 </section>
+<p class="bigname">Poonam Nasit</p>
 <footer class="site-footer">
   <div class="wrap">
     <span>© 2026 Poonam Nasit</span>
@@ -435,6 +464,7 @@
 </footer>
 
 <script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/turn.js"></script>
 <script type="module">
   /* 3D test track on wider screens with WebGL; phones keep the light SVG version */
   const host = document.getElementById('track');
