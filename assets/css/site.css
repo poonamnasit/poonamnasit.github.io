@@ -469,3 +469,15 @@ html:not(.js) .turn, .turn.flat { height: auto; }
 .skills-ai ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .skills-ai li { font: 600 17px "Barlow SC", sans-serif; padding: 4px 12px; border-radius: 6px; background: var(--blue); color: var(--surface); }
 @media (max-width: 760px) { .skills-ai { grid-template-columns: 1fr; padding: 18px; } }
+
+/* CV download: choose English or German */
+.cv-pick { position: relative; }
+.cv-pick[hidden], .cv-menu a[hidden] { display: none; }
+.cv-pick summary { list-style: none; }
+.cv-pick summary::-webkit-details-marker { display: none; }
+.cv-pick .chev { width: 16px; height: 16px; transition: transform .2s; }
+.cv-pick[open] .chev { transform: rotate(180deg); }
+.cv-menu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 15; min-width: 190px; width: 100%; padding: 6px; border-radius: 12px; background: var(--surface); border: 1px solid var(--rule); box-shadow: 0 12px 32px rgba(0, 0, 0, .22); }
+.cv-menu a, .contact .cv-menu a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 8px 12px; border-radius: 8px; font: 600 18px "Barlow SC", sans-serif; color: var(--ink); text-decoration: none; }
+.cv-menu a:hover { background: var(--blue-soft); }
+.cv-menu small { font-size: 14px; color: var(--faint); }

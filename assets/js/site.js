@@ -59,10 +59,15 @@
     for (const url of a.dataset.cv.split(' ')) {
       try {
         const r = await fetch(url, { method: 'HEAD', cache: 'no-store' });
-        if (r.ok) { a.href = url; a.hidden = false; return; }
+        if (r.ok) { a.href = url; a.hidden = false; const pick = a.closest('.cv-pick'); if (pick) pick.hidden = false; return; }
       } catch (e) {}
     }
   });
+
+  /* the CV language menu closes after a choice, a click elsewhere or Escape */
+  const picks = [...document.querySelectorAll('.cv-pick')];
+  document.addEventListener('click', e => picks.forEach(p => { if (!p.contains(e.target) || e.target.closest('.cv-menu a')) p.open = false; }));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') picks.forEach(p => { if (p.open) { p.open = false; p.querySelector('summary').focus(); } }); });
 
   /* ---------- Run something once when it scrolls into view ---------- */
   const onView = (el, fn, threshold = .35) => {
